@@ -1,0 +1,6 @@
+interface:
+  display_name: "Suntian Writing"
+  short_description: "克制而细节驱动的中文叙事写作方法"
+  default_prompt: "Use $suntian-writing to turn this material into a restrained Chinese narrative with emotional aftertaste."
+policy:
+  allow_implicit_invocation: true
